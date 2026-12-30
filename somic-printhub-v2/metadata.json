@@ -1,0 +1,6 @@
+{
+  "name": "PrintMon — Monitoring & Billing Printer",
+  "description": "Aplikasi web monitoring pemakaian multi-function printer, perhitungan biaya kuota, billing meter bulanan, dan import Excel dengan database MySQL siap XAMPP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
